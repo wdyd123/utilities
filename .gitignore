@@ -1,0 +1,13 @@
+
+
+# Local files excluded from GitHub
+__pycache__/
+*.pyc
+*.exe
+*.docx
+myo_data_*.csv
+.env
+.env.*
+!.env.example
+*.pem
+*.key
